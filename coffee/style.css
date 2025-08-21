@@ -1,0 +1,295 @@
+body{
+    font-family: 'segoe UI', sans-serif;
+    margin: 0;
+    background-color: #fdf6f1;
+    color: #3e2e20;
+}
+header{
+    background-color: #4e342e;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    padding: 1rem 2rem;
+    align-items: center;
+}
+header .logo{
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+nav a{
+    margin: 0 1rem;
+    color: white;
+    text-decoration: none;
+}
+.order-btn {
+    background-color: #d7a86e;
+    border: none;
+    padding: 0.5rem 1rem;
+    color: white;
+    border-radius: 5px;
+}
+.hero {
+    background-image: url(coffee5.webp);
+    background-size: cover;
+    padding: 5rem 2rem;
+    text-align: left;
+    color: white;
+}
+.hero h1 {
+    font-size: 3rem;
+}
+.hero button {
+     background-color: #a1887f;
+    color: white;
+    border: none;
+    padding: 0.75rem 1.5rem;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+.hero button:hover {
+    background-color: #6d4c41;
+}
+.why-us{
+    text-align: center;
+    font-size: 1.5rem;
+}
+.cards {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 1rem;
+    padding: 2rem;
+}
+.card {
+    background-color: white;
+    padding: 1rem;
+    border-radius: 10px;
+    text-align: center;
+    width: 200px;
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0.1);
+}
+.card img {
+    width: 100%;
+    border-radius: 8px;
+    max-width: 80%;
+}
+.cards button{
+    background-color: #6d4c41;
+    cursor: pointer;
+    border: none;
+    border-radius: 20px;
+    color: #f2e8dc;
+    padding: 20px;
+    margin: 20px;
+}
+.cards button:hover{
+    background-color: #f2e8dc;
+    color: #6d4c41;
+}
+.offers {
+    background-color: #f2e8dc;
+    padding: 3rem 2rem;
+    text-align: center;
+    margin: 2rem 0;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px;
+}
+.offers h2 {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+    color: #5d4037;
+}
+.offers button {
+    background-color: #a1887f;
+    color: white;
+    border: none;
+    padding: 0.75rem 1.5rem;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+.offers button:hover {
+    background-color: #6d4c41;
+}
+footer {
+    background-color: #3e2e20;
+    color: white;
+    text-align: center;
+    padding: 1rem;
+}
+.container{
+    max-width: 700px;
+    text-align: center;
+    padding: 20px;
+    margin: auto;
+}
+.title{
+    text-align: center;
+  font-family: "Chewy", system-ui;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 2.5rem;
+  display: flex;
+  justify-content: space-between;
+}
+.title h1{
+    text-align: center;
+  font-family: "Chewy", system-ui;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 4rem;
+  margin: 50px;
+}
+.title img{
+    max-width: 30%;
+    border-top-left-radius: 50%;
+    border-top-right-radius: 50%;
+}
+.menu-sec{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 30px;
+}
+.sec{
+    width: 45%;
+}
+.sec h2{
+    border-bottom: 2px solid #000;
+    padding-bottom: 5px;
+}
+.item{
+    display: flex;
+    justify-content: space-between;
+    margin: 5px 0;
+}
+.contact-container{
+    display: flex;
+    background-color: #3e2e20;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    border-width: 800px;
+    width: 70%;
+    margin: 100px auto;
+    padding: 50px;
+}
+.contact-info{
+    background-color: #f2e8dc;
+    padding: 30px;
+    width: 40%;
+    color: #3e2e20;
+    height: 300px
+}
+.contact-info h2{
+    margin-bottom: 20px;
+}
+.contact-info p{
+    margin: 15px 0;
+    font-size: 14px;
+}
+.contact-form{
+    padding: 30px;
+    width: 40%;
+}
+.contact-form h2{
+    margin-bottom: 10px;
+    color: #f2e8dc;
+}
+.contact-form p{
+    color: #f2e8dc;
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+.contact-form input, .contact-form textarea{
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border: 1px solid #f2e8dc;
+    border-radius: 6px;
+    font-size: 14px;
+}
+.contact-form button{
+    background-color: #f2e8dc;
+    color: #3e2e20;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+    font-size: 14px;
+}
+.contact-form button:hover{
+    background-color: #a1887f;
+}
+.abt-us{
+    text-align: center;
+    font-size: 1.5rem;
+    padding: 40px;
+    background-image: url(Lots\ Of\ Coffee\ Beans\ PNG.jpeg);
+    background-size: cover;
+    position: relative;
+    background-position: center;
+    color: #f2e8dc;
+}
+.abt-us .overlay{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(34, 23, 15, 0.886);
+    z-index: 1;
+}
+.abt-us h1,
+.abt-us p{
+    position: relative;
+    z-index: 2;
+}
+.con{
+    display: flex;
+    justify-content: space-between;
+    padding: 50px;
+    margin: 30px auto;
+}
+.con img{
+    max-width: 70%;
+    border-top-left-radius: 90px;
+    border-bottom-right-radius: 90px;
+    padding: 30px;
+}
+.who-we-are{
+    padding: 30px 40px;
+    background-color: #6d4c41;
+    color: #f2e8dc;
+    border-bottom-left-radius: 60px;
+    border-top-right-radius: 60px;
+    height: 70%;
+    margin-top: 30px;
+}
+.con2{
+    text-align: center;
+    font-size: 1.5rem;
+    background-color: #f2e8dc;
+    color: #6d4c41;
+    margin: 50px auto;
+    padding: 30px;
+    max-width: 40%;
+}
+.coffee{
+    text-align: center;
+    margin: 40px auto;
+    padding: 40px;
+    max-width: 30%;
+}
+.coffee img{
+    max-width: 40%;
+    border-top-left-radius: 50%;
+    border-top-right-radius: 50%;
+}
+.coffee h2{
+    background-color: #6d4c41;
+    color: #fdf6f1;
+    padding: 30px;
+    border-radius: 40px;
+    margin: 40px;
+}
